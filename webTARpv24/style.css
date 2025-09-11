@@ -104,21 +104,19 @@ nav ul li a:hover{ /*fookuses--hiit on peal*/
 }
 
 section#osa3 {
-    /*padding: 20px;*/
     display: inline-block;
-    border-left: 1px double blue;
-    border-right: 1px double blue;
-    width: 1%;
-    border-radius: 50px;
+    border-left: 2px solid blue;   /* only left border, single line */
+    background-color: #f0f8ff;     /* very light blue (AliceBlue) */
+    border-radius: 10px;           /* softer corners */
     padding: 2%;
+    width: auto;                   /* let content decide width */
 }
 
 section#osa4 {
-    /*padding: 20px;*/
     display: inline-block;
-    border-left: 1px double blue;
-    border-right: 1px double blue;
-    width: 1%;
-    border-radius: 50px;
+    border-left: 2px solid blue;
+    background-color: #f0f8ff;
+    border-radius: 10px;
     padding: 2%;
+    width: auto;
 }
